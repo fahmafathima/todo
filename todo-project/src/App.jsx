@@ -5,7 +5,7 @@ function TodoList() {
   const [todos, setTodos] = useState([]);
   const [input, setInput] = useState("");
 
-  // Add a new todo
+  
   const addTodo = () => {
     const trimmedInput = input.trim();
     if (trimmedInput === "") return; // prevent empty todos
@@ -20,7 +20,7 @@ function TodoList() {
     setInput("");
   };
 
-  // Toggle completed
+  
   const toggleComplete = (id) => {
     setTodos(
       todos.map((todo) =>
@@ -29,24 +29,24 @@ function TodoList() {
     );
   };
 
-  // Delete a todo
+  
   const deleteTodo = (id) => {
     setTodos(todos.filter((todo) => todo.id !== id));
   };
 
-  // Clear all completed todos
+  
   const clearCompleted = () => {
     setTodos(todos.filter((todo) => !todo.completed));
   };
 
-  // Count active (not completed) todos
+  
   const activeCount = todos.filter((todo) => !todo.completed).length;
 
   return (
     <div className="todo-container">
       <h2 className="header">📝 Todo List</h2>
 
-      {/* Input Row */}
+      
       <div className="input-row">
         <input
           type="text"
@@ -61,7 +61,7 @@ function TodoList() {
         </button>
       </div>
 
-      {/* Todo List */}
+    
       <ul className="todo-list">
         {todos.map((todo) => (
           <li key={todo.id} className="todo-item">
@@ -84,7 +84,7 @@ function TodoList() {
         ))}
       </ul>
 
-      {/* Footer */}
+      
       <div className="footer">``
         <span>
           {activeCount} task{activeCount !== 1 ? "s" : ""} left
