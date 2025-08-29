@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./App.css"; // Import the CSS file
+import "./App.css"; 
 
 function TodoList() {
   const [todos, setTodos] = useState([]);
@@ -8,7 +8,7 @@ function TodoList() {
   
   const addTodo = () => {
     const trimmedInput = input.trim();
-    if (trimmedInput === "") return; // prevent empty todos
+    if (trimmedInput === "") return; 
 
     const newTodo = {
       id: Date.now(),
